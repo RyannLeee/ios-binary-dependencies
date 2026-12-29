@@ -1,0 +1,9 @@
+# 本地二进制文件，不提交进 Git
+Binaries/
+Dist/
+
+# Swift Package Manager build artifacts
+.build/
+
+# macOS
+.DS_Store
